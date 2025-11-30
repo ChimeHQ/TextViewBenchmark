@@ -15,6 +15,7 @@
 		C9BDBB482AA78269003D25F7 /* types.rb in Resources */ = {isa = PBXBuildFile; fileRef = C9BDBB472AA78269003D25F7 /* types.rb */; };
 		C9BDBB4A2AA7835C003D25F7 /* SignpostNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9BDBB492AA7835C003D25F7 /* SignpostNames.swift */; };
 		C9BDBB4B2AA7835C003D25F7 /* SignpostNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9BDBB492AA7835C003D25F7 /* SignpostNames.swift */; };
+		CD6F858E2EDC8B7500A67675 /* empty.txt in Resources */ = {isa = PBXBuildFile; fileRef = CD6F858D2EDC8B7500A67675 /* empty.txt */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -38,6 +39,7 @@
 		C9BDBB422AA77ADD003D25F7 /* TextViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextViewController.swift; sourceTree = "<group>"; };
 		C9BDBB472AA78269003D25F7 /* types.rb */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.ruby; path = types.rb; sourceTree = "<group>"; };
 		C9BDBB492AA7835C003D25F7 /* SignpostNames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignpostNames.swift; sourceTree = "<group>"; };
+		CD6F858D2EDC8B7500A67675 /* empty.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = empty.txt; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -101,6 +103,7 @@
 		C9BDBB442AA78195003D25F7 /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				CD6F858D2EDC8B7500A67675 /* empty.txt */,
 				C9BDBB472AA78269003D25F7 /* types.rb */,
 			);
 			path = Data;
@@ -196,6 +199,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CD6F858E2EDC8B7500A67675 /* empty.txt in Resources */,
 				C9BDBB482AA78269003D25F7 /* types.rb in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
