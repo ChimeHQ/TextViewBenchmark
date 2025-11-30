@@ -3,20 +3,8 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 70;
 	objects = {
-
-/* Begin PBXBuildFile section */
-		C9BDBB1A2AA7797D003D25F7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9BDBB192AA7797D003D25F7 /* AppDelegate.swift */; };
-		C9BDBB1C2AA7797E003D25F7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C9BDBB1B2AA7797E003D25F7 /* Assets.xcassets */; };
-		C9BDBB1F2AA7797E003D25F7 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = C9BDBB1D2AA7797E003D25F7 /* MainMenu.xib */; };
-		C9BDBB342AA7797E003D25F7 /* TextViewBenchmarkUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9BDBB332AA7797E003D25F7 /* TextViewBenchmarkUITests.swift */; };
-		C9BDBB432AA77ADD003D25F7 /* TextViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9BDBB422AA77ADD003D25F7 /* TextViewController.swift */; };
-		C9BDBB482AA78269003D25F7 /* types.rb in Resources */ = {isa = PBXBuildFile; fileRef = C9BDBB472AA78269003D25F7 /* types.rb */; };
-		C9BDBB4A2AA7835C003D25F7 /* SignpostNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9BDBB492AA7835C003D25F7 /* SignpostNames.swift */; };
-		C9BDBB4B2AA7835C003D25F7 /* SignpostNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9BDBB492AA7835C003D25F7 /* SignpostNames.swift */; };
-		CD6F858E2EDC8B7500A67675 /* empty.txt in Resources */ = {isa = PBXBuildFile; fileRef = CD6F858D2EDC8B7500A67675 /* empty.txt */; };
-/* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		C9BDBB302AA7797E003D25F7 /* PBXContainerItemProxy */ = {
@@ -30,17 +18,23 @@
 
 /* Begin PBXFileReference section */
 		C9BDBB162AA7797D003D25F7 /* TextViewBenchmark.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TextViewBenchmark.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		C9BDBB192AA7797D003D25F7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C9BDBB1B2AA7797E003D25F7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		C9BDBB1E2AA7797E003D25F7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
-		C9BDBB202AA7797E003D25F7 /* TextViewBenchmark.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TextViewBenchmark.entitlements; sourceTree = "<group>"; };
 		C9BDBB2F2AA7797E003D25F7 /* TextViewBenchmarkUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TextViewBenchmarkUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		C9BDBB332AA7797E003D25F7 /* TextViewBenchmarkUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextViewBenchmarkUITests.swift; sourceTree = "<group>"; };
-		C9BDBB422AA77ADD003D25F7 /* TextViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextViewController.swift; sourceTree = "<group>"; };
-		C9BDBB472AA78269003D25F7 /* types.rb */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.ruby; path = types.rb; sourceTree = "<group>"; };
-		C9BDBB492AA7835C003D25F7 /* SignpostNames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignpostNames.swift; sourceTree = "<group>"; };
-		CD6F858D2EDC8B7500A67675 /* empty.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = empty.txt; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CD6F85A52EDC8BBE00A67675 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				SignpostNames.swift,
+			);
+			target = C9BDBB2E2AA7797E003D25F7 /* TextViewBenchmarkUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CD6F85932EDC8BBC00A67675 /* TextViewBenchmarkUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = TextViewBenchmarkUITests; sourceTree = "<group>"; };
+		CD6F859E2EDC8BBE00A67675 /* TextViewBenchmark */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (CD6F85A52EDC8BBE00A67675 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = TextViewBenchmark; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		C9BDBB132AA7797D003D25F7 /* Frameworks */ = {
@@ -63,8 +57,8 @@
 		C9BDBB0D2AA7797D003D25F7 = {
 			isa = PBXGroup;
 			children = (
-				C9BDBB182AA7797D003D25F7 /* TextViewBenchmark */,
-				C9BDBB322AA7797E003D25F7 /* TextViewBenchmarkUITests */,
+				CD6F859E2EDC8BBE00A67675 /* TextViewBenchmark */,
+				CD6F85932EDC8BBC00A67675 /* TextViewBenchmarkUITests */,
 				C9BDBB172AA7797D003D25F7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -76,37 +70,6 @@
 				C9BDBB2F2AA7797E003D25F7 /* TextViewBenchmarkUITests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		C9BDBB182AA7797D003D25F7 /* TextViewBenchmark */ = {
-			isa = PBXGroup;
-			children = (
-				C9BDBB192AA7797D003D25F7 /* AppDelegate.swift */,
-				C9BDBB1B2AA7797E003D25F7 /* Assets.xcassets */,
-				C9BDBB1D2AA7797E003D25F7 /* MainMenu.xib */,
-				C9BDBB202AA7797E003D25F7 /* TextViewBenchmark.entitlements */,
-				C9BDBB422AA77ADD003D25F7 /* TextViewController.swift */,
-				C9BDBB492AA7835C003D25F7 /* SignpostNames.swift */,
-			);
-			path = TextViewBenchmark;
-			sourceTree = "<group>";
-		};
-		C9BDBB322AA7797E003D25F7 /* TextViewBenchmarkUITests */ = {
-			isa = PBXGroup;
-			children = (
-				C9BDBB442AA78195003D25F7 /* Data */,
-				C9BDBB332AA7797E003D25F7 /* TextViewBenchmarkUITests.swift */,
-			);
-			path = TextViewBenchmarkUITests;
-			sourceTree = "<group>";
-		};
-		C9BDBB442AA78195003D25F7 /* Data */ = {
-			isa = PBXGroup;
-			children = (
-				CD6F858D2EDC8B7500A67675 /* empty.txt */,
-				C9BDBB472AA78269003D25F7 /* types.rb */,
-			);
-			path = Data;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -123,6 +86,9 @@
 			buildRules = (
 			);
 			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CD6F859E2EDC8BBE00A67675 /* TextViewBenchmark */,
 			);
 			name = TextViewBenchmark;
 			productName = TextViewBenchmark;
@@ -141,6 +107,9 @@
 			);
 			dependencies = (
 				C9BDBB312AA7797E003D25F7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CD6F85932EDC8BBC00A67675 /* TextViewBenchmarkUITests */,
 			);
 			name = TextViewBenchmarkUITests;
 			productName = TextViewBenchmarkUITests;
@@ -190,8 +159,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C9BDBB1C2AA7797E003D25F7 /* Assets.xcassets in Resources */,
-				C9BDBB1F2AA7797E003D25F7 /* MainMenu.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -199,8 +166,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CD6F858E2EDC8B7500A67675 /* empty.txt in Resources */,
-				C9BDBB482AA78269003D25F7 /* types.rb in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -211,9 +176,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C9BDBB1A2AA7797D003D25F7 /* AppDelegate.swift in Sources */,
-				C9BDBB4A2AA7835C003D25F7 /* SignpostNames.swift in Sources */,
-				C9BDBB432AA77ADD003D25F7 /* TextViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -221,8 +183,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C9BDBB342AA7797E003D25F7 /* TextViewBenchmarkUITests.swift in Sources */,
-				C9BDBB4B2AA7835C003D25F7 /* SignpostNames.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -235,17 +195,6 @@
 			targetProxy = C9BDBB302AA7797E003D25F7 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
-
-/* Begin PBXVariantGroup section */
-		C9BDBB1D2AA7797E003D25F7 /* MainMenu.xib */ = {
-			isa = PBXVariantGroup;
-			children = (
-				C9BDBB1E2AA7797E003D25F7 /* Base */,
-			);
-			name = MainMenu.xib;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		C9BDBB372AA7797E003D25F7 /* Debug */ = {
@@ -423,7 +372,6 @@
 		C9BDBB402AA7797E003D25F7 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 77X93NZ3G2;
@@ -440,7 +388,6 @@
 		C9BDBB412AA7797E003D25F7 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 77X93NZ3G2;
